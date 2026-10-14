@@ -12,6 +12,7 @@ pub enum ErrorType {
 pub struct Site {
     pub name: String,
     pub url: String,
+    pub probe_url: Option<String>,
     pub error_type: ErrorType,
     pub error_msg: Option<String>,
     pub error_url: Option<String>,
@@ -21,6 +22,13 @@ pub struct Site {
 impl Site {
     pub fn profile_url(&self, username: &str) -> String {
         self.url.replace("{}", username)
+    }
+
+    pub fn fetch_url(&self, username: &str) -> String {
+        match &self.probe_url {
+            Some(probe) => probe.replace("{}", username),
+            None => self.profile_url(username),
+        }
     }
 }
 

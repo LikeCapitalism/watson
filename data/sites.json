@@ -93,5 +93,50 @@
     "url": "https://news.ycombinator.com/user?id={}",
     "error_type": "message",
     "error_msg": "No such user."
+  },
+  {
+    "name": "Duolingo",
+    "url": "https://www.duolingo.com/profile/{}",
+    "probe_url": "https://www.duolingo.com/2017-06-30/users?username={}",
+    "error_type": "message",
+    "error_msg": "\"users\":[]"
+  },
+  {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/{}/",
+    "error_type": "message",
+    "error_msg": "<title>Instagram</title>"
+  },
+  {
+    "name": "Telegram",
+    "url": "https://t.me/{}",
+    "error_type": "message",
+    "error_msg": "Contact @",
+    "regex_check": "^[a-zA-Z][a-zA-Z0-9_]{4,31}$"
+  },
+  {
+    "name": "Flickr",
+    "url": "https://www.flickr.com/people/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/User:{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "osu!",
+    "url": "https://osu.ppy.sh/users/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Roblox",
+    "url": "https://www.roblox.com/user.aspx?username={}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Gravatar",
+    "url": "https://en.gravatar.com/{}",
+    "error_type": "status_code"
   }
 ]

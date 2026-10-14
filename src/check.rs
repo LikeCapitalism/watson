@@ -32,7 +32,7 @@ pub struct CheckOutcome {
 }
 
 async fn looks_present(client: &reqwest::Client, site: &Site, username: &str) -> Option<bool> {
-    let url = site.profile_url(username);
+    let url = site.fetch_url(username);
     let response = client.get(&url).send().await.ok()?;
 
     match site.error_type {
