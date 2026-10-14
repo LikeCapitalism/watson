@@ -11,7 +11,7 @@ if ! command -v git >/dev/null 2>&1; then
   exit 1
 fi
 
-repo_url="${WATSON_REPO_URL:-https://codeberg.org/likecaptalism/watson.git}"
+repo_url="${WATSON_REPO_URL:-https://codeberg.org/LikeCapitalism/watson.git}"
 work_dir="$(mktemp -d)"
 trap 'rm -rf "$work_dir"' EXIT
 

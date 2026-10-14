@@ -9,7 +9,7 @@ if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
     exit 1
 }
 
-$repoUrl = if ($env:WATSON_REPO_URL) { $env:WATSON_REPO_URL } else { "https://codeberg.org/likecaptalism/watson.git" }
+$repoUrl = if ($env:WATSON_REPO_URL) { $env:WATSON_REPO_URL } else { "https://codeberg.org/LikeCapitalism/watson.git" }
 $workDir = Join-Path $env:TEMP ("watson-install-" + [guid]::NewGuid())
 git clone --depth 1 $repoUrl $workDir
 

@@ -21,7 +21,7 @@ iwr -useb https://codeberg.org/LikeCapitalism/watson/raw/branch/master/scripts/g
 ### From a local clone
 
 ```
-git clone https://codeberg.org/likecaptalism/watson.git
+git clone https://codeberg.org/LikeCapitalism/watson.git
 cd watson
 ./scripts/install.sh        # macOS / Linux
 ./scripts/install.ps1       # Windows (PowerShell)
