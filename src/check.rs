@@ -12,6 +12,18 @@ pub enum Verdict {
     NetError,
 }
 
+impl Verdict {
+    pub fn label(&self) -> &'static str {
+        match self {
+            Verdict::Found => "found",
+            Verdict::NotFound => "not_found",
+            Verdict::Unknown => "unknown",
+            Verdict::Skipped => "skipped",
+            Verdict::NetError => "error",
+        }
+    }
+}
+
 #[derive(Debug, Clone)]
 pub struct CheckOutcome {
     pub site: String,
