@@ -138,5 +138,37 @@
     "name": "Gravatar",
     "url": "https://en.gravatar.com/{}",
     "error_type": "status_code"
+  },
+  {
+    "name": "Modrinth",
+    "url": "https://modrinth.com/user/{}",
+    "probe_url": "https://api.modrinth.com/v2/user/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Gitee",
+    "url": "https://gitee.com/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "SourceHut",
+    "url": "https://sr.ht/~{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Codewars",
+    "url": "https://www.codewars.com/users/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Facebook",
+    "url": "https://www.facebook.com/{}",
+    "error_type": "message",
+    "error_msg": "<title>Facebook</title>"
   }
 ]
