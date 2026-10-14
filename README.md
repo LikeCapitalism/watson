@@ -9,13 +9,13 @@ Check whether a username exists across a range of websites.
 macOS / Linux:
 
 ```
-curl -fsSL https://codeberg.org/likecaptalism/watson/raw/branch/master/scripts/get.sh | sh
+curl -fsSL https://codeberg.org/LikeCapitalism/watson/raw/branch/master/scripts/get.sh | sh
 ```
 
 Windows (PowerShell):
 
 ```
-iwr -useb https://codeberg.org/likecaptalism/watson/raw/branch/master/scripts/get.ps1 | iex
+iwr -useb https://codeberg.org/LikeCapitalism/watson/raw/branch/master/scripts/get.ps1 | iex
 ```
 
 ### From a local clone
