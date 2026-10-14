@@ -2,6 +2,9 @@
 name = "watson"
 version = "0.1.0"
 edition = "2024"
+description = "Check username existence across websites, with a false-positive filter"
+license = "MIT"
+repository = "https://codeberg.org/likecaptalism/watson"
 
 [dependencies]
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
