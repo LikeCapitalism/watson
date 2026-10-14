@@ -170,5 +170,21 @@
     "url": "https://www.facebook.com/{}",
     "error_type": "message",
     "error_msg": "<title>Facebook</title>"
+  },
+  {
+    "name": "X",
+    "url": "https://x.com/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Snapchat",
+    "url": "https://www.snapchat.com/add/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/{}/",
+    "error_type": "message",
+    "error_msg": "User not found"
   }
 ]
