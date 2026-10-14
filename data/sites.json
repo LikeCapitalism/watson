@@ -1,0 +1,97 @@
+[
+  {
+    "name": "GitHub",
+    "url": "https://github.com/{}",
+    "error_type": "status_code",
+    "regex_check": "^[a-zA-Z0-9](?:[a-zA-Z0-9]|-(?=[a-zA-Z0-9])){0,38}$"
+  },
+  {
+    "name": "GitLab",
+    "url": "https://gitlab.com/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Codeberg",
+    "url": "https://codeberg.org/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Docker Hub",
+    "url": "https://hub.docker.com/u/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "npm",
+    "url": "https://www.npmjs.com/~{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "PyPI",
+    "url": "https://pypi.org/user/{}/",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Dev.to",
+    "url": "https://dev.to/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Medium",
+    "url": "https://medium.com/@{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "SoundCloud",
+    "url": "https://soundcloud.com/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Reddit",
+    "url": "https://www.reddit.com/user/{}/about.json",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Mastodon Social",
+    "url": "https://mastodon.social/@{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Lichess",
+    "url": "https://lichess.org/@/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/@{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "Keybase",
+    "url": "https://keybase.io/{}",
+    "error_type": "status_code"
+  },
+  {
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/@{}",
+    "error_type": "message",
+    "error_msg": "Couldn't find this account"
+  },
+  {
+    "name": "Twitch",
+    "url": "https://www.twitch.tv/{}",
+    "error_type": "message",
+    "error_msg": "unless you've got a time machine"
+  },
+  {
+    "name": "Steam",
+    "url": "https://steamcommunity.com/id/{}",
+    "error_type": "message",
+    "error_msg": "The specified profile could not be found"
+  },
+  {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/user?id={}",
+    "error_type": "message",
+    "error_msg": "No such user."
+  }
+]
